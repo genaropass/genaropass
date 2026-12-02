@@ -32,4 +32,4 @@ Plataforma modular basada en IA para optimizar procesos operativos, gestión doc
 ## 📫 Contacto
 
 - **LinkedIn:** [linkedin.com/in/genaro-pássero](https://www.linkedin.com/in/genaro-p%C3%A1ssero-52a72a3a2/)
-- **Email:** `genaropass98@gmail.com` / `passerogenaro@gmail.com`
+- **Email:** `genaropass98@gmail.com` / `genaropassero@gmail.com`
